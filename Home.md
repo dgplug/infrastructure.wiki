@@ -10,6 +10,7 @@ Welcome to the infrastructure wiki!
 * ircbot (batul)
 * tenida (supybot based)
 * IRC channel (we have ops)
+* pisg based IRC stat (https://dgplug.org/ircstat/)
 
 
 ### New services we want (please add below)
