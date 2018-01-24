@@ -10,3 +10,9 @@ Welcome to the infrastructure wiki!
 * ircbot (batul)
 * tenida (supybot based)
 * IRC channel (we have ops)
+
+
+### New services we want (please add below)
+
+* Caldav service
+* onion address
