@@ -15,5 +15,6 @@ Welcome to the infrastructure wiki!
 
 ### New services we want (please add below)
 
+* Staging environment
 * Caldav service
 * onion address
