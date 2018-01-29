@@ -18,3 +18,4 @@ Welcome to the infrastructure wiki!
 * Staging environment
 * Caldav service
 * onion address
+* ZNC bouncer
