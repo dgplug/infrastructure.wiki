@@ -28,5 +28,8 @@ Add all the auto-ops for the #dgplug channel below.
 * chandankumar
 * trishnag
 * siddhesh
+* mbuf
+* fhackdroid
+* CuriousLearner
 * kushal
 
