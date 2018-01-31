@@ -19,3 +19,14 @@ Welcome to the infrastructure wiki!
 * Caldav service
 * onion address
 * ZNC bouncer
+
+### Ops list for #dgplug channel
+
+Add all the auto-ops for the #dgplug channel below.
+
+* sayan
+* chandankumar
+* trishnag
+* siddhesh
+* kushal
+
